@@ -1,6 +1,7 @@
 name: shellcheck
 
 on:
+  workflow_call:
   push:
   pull_request:
 
